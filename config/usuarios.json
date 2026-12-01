@@ -35,6 +35,18 @@
       "clave": "2351",
       "nombre": "I.E. TECNICA COSMOPOLITANO DE COLOMBIA",
       "ciudad": "SOLEDAD"
+    },
+    {
+      "dane": "108001000123",
+      "clave": "0123",
+      "nombre": "IED CRUZADA SOCIAL",
+      "ciudad": "BARRANQUILLA"
+    },
+     {
+      "dane": "10800",
+      "clave": "0123",
+      "nombre": "IED CRUZADA SOCIAL",
+      "ciudad": "BARRANQUILLA"
     }
   ]
 }
