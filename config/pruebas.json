@@ -1,25 +1,32 @@
 {
   "pruebas": [
+     {
+      "id": "CHECK",
+      "nombre": "Saber Check",
+      "carpeta": "saber check",
+      "tipo": "periodica",
+      "orden": 1
+    },
     {
       "id": "ALFA",
       "nombre": "Misión Alfa",
       "carpeta": "mision_alfa",
       "tipo": "periodica",
-      "orden": 1
+      "orden": 2
     },
     {
       "id": "BETA",
       "nombre": "Misión Beta",
       "carpeta": "mision_beta",
       "tipo": "periodica",
-      "orden": 2
+      "orden": 3
     },
     {
       "id": "GAMMA",
       "nombre": "Misión Gamma",
       "carpeta": "mision_gamma",
       "tipo": "periodica",
-      "orden": 3
+      "orden": 4
     }
   ]
 }
