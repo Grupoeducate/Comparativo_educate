@@ -3,7 +3,7 @@
      {
       "id": "CHECK",
       "nombre": "Saber Check",
-      "carpeta": "saber check",
+      "carpeta": "saber_check",
       "tipo": "periodica",
       "orden": 1
     },
